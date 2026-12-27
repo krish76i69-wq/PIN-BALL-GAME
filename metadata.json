@@ -1,0 +1,6 @@
+{
+  "name": "Neon Pinball",
+  "description": "A standalone single-file HTML5 Canvas neon arcade pinball game with sub-stepped physics, flippers, bumpers, drop targets, bonus lane, ball save, and Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
